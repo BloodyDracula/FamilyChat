@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="call_background">#FF000000</color>
+    <color name="overlay_scrim">#99000000</color>
+    <color name="accent_green">#FF25D366</color>
+    <color name="accent_red">#FFE53935</color>
+    <color name="controls_gradient_start">#00000000</color>
+    <color name="controls_gradient_end">#CC000000</color>
+    <color name="pip_border">#33FFFFFF</color>
+</resources>

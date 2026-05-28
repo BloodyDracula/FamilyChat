@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FamilyChat</string>
+
+    <string name="home_title">Семейный звонок</string>
+    <string name="call_code_hint">Код звонка</string>
+    <string name="call_code_placeholder">00-00-00</string>
+    <string name="btn_call">Позвонить</string>
+    <string name="btn_create_call">Создать звонок</string>
+    <string name="invite_link">Приглашение</string>
+    <string name="copy_link">Скопировать ссылку</string>
+    <string name="link_copied">Ссылка скопирована</string>
+    <string name="settings">Настройки</string>
+
+    <string name="connecting">Соединение…</string>
+    <string name="calling">Вызов…</string>
+    <string name="cancel">Отменить</string>
+
+    <string name="incoming_call">Входящий звонок</string>
+    <string name="incoming_from">Звонок %1$s</string>
+    <string name="answer">Ответить</string>
+    <string name="answer_video">С видео</string>
+    <string name="answer_audio">Без видео</string>
+    <string name="decline">Отклонить</string>
+
+    <string name="settings_title">Настройки</string>
+    <string name="default_camera">Камера по умолчанию</string>
+    <string name="camera_front">Фронтальная</string>
+    <string name="camera_back">Тыловая</string>
+    <string name="auto_accept_video">Автоответ с видео</string>
+    <string name="signal_server">Сервер сигнализации (WSS)</string>
+    <string name="turn_server">TURN-сервер</string>
+    <string name="turn_user">TURN логин</string>
+    <string name="turn_pass">TURN пароль</string>
+    <string name="save">Сохранить</string>
+    <string name="saved">Сохранено</string>
+
+    <string name="error_no_camera">Камера недоступна</string>
+    <string name="error_no_mic">Микрофон недоступен</string>
+    <string name="error_permissions">Нужны разрешения камеры и микрофона</string>
+    <string name="error_connect">Не удалось соединиться</string>
+    <string name="error_room_full">Комната занята</string>
+    <string name="error_room_not_found">Код не найден</string>
+    <string name="error_invalid_code">Введите 6 цифр кода</string>
+    <string name="error_network">Нет сети</string>
+
+    <string name="notification_channel">Активный звонок</string>
+    <string name="notification_title">Звонок идёт</string>
+    <string name="notification_end">Завершить</string>
+
+    <string name="mute">Выключить микрофон</string>
+    <string name="unmute">Включить микрофон</string>
+    <string name="camera_off">Выключить камеру</string>
+    <string name="camera_on">Включить камеру</string>
+    <string name="switch_camera">Переключить камеру</string>
+    <string name="speaker">Громкая связь</string>
+    <string name="end_call">Завершить</string>
+</resources>
